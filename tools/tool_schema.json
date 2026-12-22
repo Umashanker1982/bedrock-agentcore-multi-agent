@@ -1,0 +1,20 @@
+[
+  {"name": "get_customer_record",
+   "description": "Look up a customer record (name, tier, email, open tickets) by customer id, e.g. C-1001.",
+   "inputSchema": {"type": "object",
+     "properties": {"customer_id": {"type": "string", "description": "Customer id like C-1001"}},
+     "required": ["customer_id"]}},
+  {"name": "query_orders",
+   "description": "Query a customer's orders from the orders database, optionally filtered by status (DELAYED, SHIPPED, DELIVERED, REFUND_REQUESTED).",
+   "inputSchema": {"type": "object",
+     "properties": {"customer_id": {"type": "string"},
+                    "status": {"type": "string", "description": "Optional status filter"}},
+     "required": ["customer_id"]}},
+  {"name": "send_notification",
+   "description": "Send a short notification (email or sms) to a customer. Only call after the user confirms.",
+   "inputSchema": {"type": "object",
+     "properties": {"customer_id": {"type": "string"},
+                    "channel": {"type": "string", "description": "email or sms"},
+                    "message": {"type": "string", "description": "1-500 characters"}},
+     "required": ["customer_id", "channel", "message"]}}
+]

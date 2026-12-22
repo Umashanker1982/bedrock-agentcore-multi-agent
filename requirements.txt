@@ -1,0 +1,10 @@
+# Agent (deployed to AgentCore Runtime) - see agent/requirements.txt
+bedrock-agentcore>=1.30
+strands-agents[anthropic]>=1.70
+mcp>=2.0
+requests>=2.31
+aws-opentelemetry-distro>=0.10
+# Deployment / ops scripts
+boto3>=1.40
+bedrock-agentcore-starter-toolkit>=0.3
+matplotlib>=3.8

@@ -1,0 +1,11 @@
+.env
+deploy_state.json
+.bedrock_agentcore.yaml
+agent/.bedrock_agentcore.yaml
+agent/.bedrock_agentcore/
+.bedrock_agentcore/
+__pycache__/
+*.zip
+.venv/
+dependencies.hash
+evidence/otel_spans.jsonl
